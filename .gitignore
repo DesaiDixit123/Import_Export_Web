@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+admin/.env
+admin/.env.*
+admin/update/update/update-files/.env
+*.zip
+*.md
+*.sql
+admin/app/Config/Database.php
+admin/writable/debugbar/
+admin/writable/session/ci_session*

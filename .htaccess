@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /
+
+# Send API requests to the CodeIgniter backend under /admin.
+RewriteRule ^api/(.*)$ /admin/index.php/api/$1 [L,QSA]
+RewriteRule ^partner/api/(.*)$ /admin/index.php/partner/api/$1 [L,QSA]
+
+# Handle all other requests as React routes
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /index.html [L]
